@@ -4,7 +4,6 @@
 **Đề tài:** I2C đọc cảm biến ánh sáng BH1750 tự chỉnh độ sáng trên Arty A7-35T  
 **Sinh viên thực hiện:** Hoàng Trung Hiếu — MSSV: DT070217 — Lớp: L02
 **Giảng viên hướng dẫn:** ThS. Nguyễn Thanh Ngọc
-
 **Nền tảng phần cứng:** Digilent Arty A7-35T (`xc7a35ticsg324-1L`)  
 **Công cụ thiết kế:** Xilinx Vivado 2022.2  
 **Ngôn ngữ mô tả phần cứng:** VHDL  
