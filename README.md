@@ -2,7 +2,7 @@
 
 **Học phần:** Thực tập cơ sở 2  
 **Đề tài:** I2C đọc cảm biến ánh sáng BH1750 tự chỉnh độ sáng trên Arty A7-35T  
-**Sinh viên thực hiện:** Hoàng Trung Hiếu — MSSV: DT070217 — Lớp: L02
+**Sinh viên thực hiện:** Hoàng Trung Hiếu MSSV: DT070217  Lớp: L02
 **Giảng viên hướng dẫn:** ThS. Nguyễn Thanh Ngọc 
 **Ngôn ngữ mô tả phần cứng:** VHDL  
 **Video Demo:** https://drive.google.com/drive/folders/1zpbIiBRc7CM9pGqNSfBwnjunaSXn87Go?usp=sharing
