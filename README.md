@@ -2,8 +2,8 @@
 
 **Học phần:** Thực tập cơ sở 2  
 **Đề tài:** I2C đọc cảm biến ánh sáng BH1750 tự chỉnh độ sáng trên Arty A7-35T  
-Sinh viên thực hiện: Phạm Quang Anh — MSSV: DT070202 — Lớp: L02
-Giảng viên hướng dẫn: ThS. Nguyễn Thanh Ngọc
+**Sinh viên thực hiện:** Hoàng Trung Hiếu — MSSV: DT070217 — Lớp: L02
+**Giảng viên hướng dẫn:** ThS. Nguyễn Thanh Ngọc
 **Nền tảng phần cứng:** Digilent Arty A7-35T (`xc7a35ticsg324-1L`)  
 **Công cụ thiết kế:** Xilinx Vivado 2022.2  
 **Ngôn ngữ mô tả phần cứng:** VHDL  
@@ -114,19 +114,15 @@ Các nội dung cần trình bày trong phần kết quả:
 
 ### Hình ảnh minh họa
 
-**1. Sơ đồ RTL trên Vivado:**
-
-![RTL Schematic](Anh_thu_nghiem/rtl_schematic.png)
-
-**2. Dạng sóng mô phỏng:**
+**1. Dạng sóng mô phỏng:**
 
 ![Simulation Waveform](Anh_thu_nghiem/waveform.png)
 
-**3. Hình ảnh đấu nối phần cứng:**
+**2. Hình ảnh đấu nối phần cứng:**
 
 ![Hardware Wiring](Anh_thu_nghiem/hardware_wiring.jpg)
 
-**4. Kết quả thử nghiệm thực tế:**
+**3. Kết quả thử nghiệm thực tế:**
 
 ![Hardware Result](Anh_thu_nghiem/hardware_result.jpg)
 
