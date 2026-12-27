@@ -1,4 +1,4 @@
-# ĐỌC CẢM BIẾN ÁNH SÁNG BH1750 QUA I2C VÀ TỰ ĐỘNG ĐIỀU CHỈNH ĐỘ SÁNG LED TRÊN ARTY A7-35T
+## ĐỌC CẢM BIẾN ÁNH SÁNG BH1750 QUA I2C VÀ TỰ ĐỘNG ĐIỀU CHỈNH ĐỘ SÁNG LED TRÊN ARTY A7-35T
 
 **Học phần:** Thực tập cơ sở 2  
 **Đề tài:** I2C đọc cảm biến ánh sáng BH1750 tự chỉnh độ sáng trên Arty A7-35T  
