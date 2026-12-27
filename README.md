@@ -7,7 +7,6 @@
 **Ngôn ngữ mô tả phần cứng:** VHDL<br>
 **Video Demo:** [Xem video Demo](https://drive.google.com/drive/folders/1zpbIiBRc7CM9pGqNSfBwnjunaSXn87Go?usp=sharing)
 ---
-
 ## 1. Giới thiệu đề tài
 
 Đề tài xây dựng hệ thống đo cường độ ánh sáng môi trường sử dụng cảm biến **BH1750** thông qua giao tiếp **I2C** trên bo mạch FPGA **Digilent Arty A7-35T**.
