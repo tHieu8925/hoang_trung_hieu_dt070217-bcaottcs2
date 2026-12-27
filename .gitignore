@@ -1,1 +1,17 @@
+# Bo qua cac thu muc tam cua Vivado
+.cache/
+.hw/
+.ip_user_files/
+.runs/
+.sim/
+.gen/
+.Xil/
 
+# Bo qua cac file nhat ky va log
+*.jou
+*.log
+*.str
+
+# Bo qua file Bitstream va file nhi phan sinh ra
+*.bit
+*.bin
